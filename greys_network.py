@@ -130,7 +130,7 @@ DEFAULT_STATUS = "Alive"
 # toggled on -- the viewer's own watch position, and the one piece of this file
 # that is about a person rather than about canon.
 SHOWS = {
-    "GA":  {"title": "Grey's Anatomy",   "seasons": 22, "episodes": 27,
+    "GA":  {"title": "Grey's Anatomy",   "seasons": 23, "episodes": 27,
             "start": (22, 2), "on": True},
     "S19": {"title": "Station 19",       "seasons": 7,  "episodes": 18,
             "start": (7, 18), "on": True},
@@ -190,6 +190,9 @@ GOT_TOGETHER = {
     frozenset({"April Kepner", "Jackson Avery"}): (9, 1),
     # Hooked up at 18x09, only official at 19x20.
     frozenset({"Jo Wilson", "Atticus Lincoln"}): (19, 20),
+    # Hookups only through 22x16 ("she does not want more than hook-ups");
+    # he asks to date her properly in the stairwell at 22x18 and she agrees.
+    frozenset({"Simone Griffith", "Wes Bryant"}): (22, 18),
 }
 
 # When each couple actually got married. Relationship_Type records where a tie
@@ -350,7 +353,12 @@ def _romantic_edges() -> List[Tuple]:
         ("Amelia Shepherd", "Tom Koracick", "Fling", (14, 6), (14, 6)),
         # 19x15's own scene table names the beat: "Kai and Amelia break up."
         ("Amelia Shepherd", "Kai Bartley", "Dating", (18, 8), (19, 15)),
-        ("Amelia Shepherd", "Toni Wright", "Dating", (22, 11), (22, 18)),
+        # The 22x18 walk-out is not an end: she says at 23x01 she is "not done
+        # yet" and they are together through 23x04.
+        ("Amelia Shepherd", "Toni Wright", "Dating", (22, 11), None),
+        # Revealed in lingerie on Amelia's couch at 22x18; Amelia calls
+        # sleeping with her a mistake at 23x01 and recommits to Toni.
+        ("Amelia Shepherd", "Cass Beckman", "Fling", (22, 18), (23, 1)),
         ("Owen Hunt", "Beth Whitman", "Dating", (5, 15), (5, 15)),
         ("Owen Hunt", "Cristina Yang", "Married", (5, 6), (9, 10)),
         ("Owen Hunt", "Emma Marling", "Dating", (10, 4), (10, 14)),
@@ -433,16 +441,18 @@ def _romantic_edges() -> List[Tuple]:
         # On-screen breakup in 21x13; she does not appear again.
         ("Benson Kwan", "Molly Tran", "Dating", (21, 2), (21, 13)),
         ("Lucas Adams", "Cara Ford", "Fling", (19, 10), (19, 1)),
-        ("Lucas Adams", "Dani Spencer", "Fling", (22, 16), (22, 16)),
+        ("Lucas Adams", "Dani Spencer", "Fling", (22, 15), (22, 16)),
         ("Simone Griffith", "Trey Delgado", "Dating", (19, 9), (19, 20)),
         ("Simone Griffith", "Lucas Adams", "Dating", (19, 9), (22, 1)),
-        ("Simone Griffith", "Wes Bryant", "Fling", (21, 17), None),
+        ("Simone Griffith", "Wes Bryant", "Dating", (21, 17), None),
         ("Taryn Helm", "Mika Yasuda", "Dating", (19, 9), (20, 9)),
         ("Benson Kwan", "Jules Millin", "Fling", (19, 3), (19, 1)),
-        ("Benson Kwan", "Kavita Mohanty", "Dating", (22, 7), (22, 16)),
+        # He walks away in the ambulance bay at 22x13; she is never on screen again.
+        ("Benson Kwan", "Kavita Mohanty", "Dating", (22, 7), (22, 13)),
         ("Winston Ndugu", "Monica Beltran", "Fling", (20, 10), (20, 10)),
         ("Winston Ndugu", "Iris", "Dating", (22, 8), (22, 15)),
-        ("Jules Millin", "Winston Ndugu", "Dating", (22, 15), None),
+        # Ends in the on-call room at 23x02; 23x03 is the post-breakup awkwardness.
+        ("Jules Millin", "Winston Ndugu", "Dating", (22, 15), (23, 2)),
     ]
 
 
@@ -709,6 +719,8 @@ def _end_episode_is_known() -> List[dict]:
         {"Source": "Maya Bishop", "Target": "Jack Gibson"},
         # Simone turns down getting back together in the 22x01 opener.
         {"Source": "Simone Griffith", "Target": "Lucas Adams"},
+        # Amelia calls the night with Cass a mistake in the 23x01 opener.
+        {"Source": "Amelia Shepherd", "Target": "Cass Beckman"},
     ]
 
 

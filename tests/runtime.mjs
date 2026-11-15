@@ -239,7 +239,7 @@ if (!errors.length) {
                                    sel.value='GA'; fire(sel,'change');
                                    const season=doc.getElementById('season');
                                    const ppBefore=doc.getElementById('season-PP').value;
-                                   season.value=22; doc.getElementById('episode').value=27;
+                                   season.value=season.max; doc.getElementById('episode').value=doc.getElementById('episode').max;
                                    fire(season,'input');
                                    const btn=doc.getElementById('play');
                                    fire(btn,'click');
@@ -259,7 +259,7 @@ if (!errors.length) {
                                    const sel=doc.getElementById('play-show');
                                    sel.value='ALL'; fire(sel,'change');
                                    const season=doc.getElementById('season');
-                                   season.value=22; doc.getElementById('episode').value=27;
+                                   season.value=season.max; doc.getElementById('episode').value=doc.getElementById('episode').max;
                                    fire(season,'input');
                                    const btn=doc.getElementById('play');
                                    fire(btn,'click');   // rewinds the universe to the start
