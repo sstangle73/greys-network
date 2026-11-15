@@ -583,7 +583,6 @@ EXCLUDED = {
     # than one date.
     frozenset({"Alex Karev", "Reed Adamson"}): "fails the scope rule -- propositioned, not consummated",
     frozenset({"April Kepner", "Robert Stark"}): "fails the scope rule",
-    frozenset({"Amelia Shepherd", "Cass Beckman"}): "fails the scope rule",
     frozenset({"Lucas Adams", "Katie Rogers"}): "fails the scope rule",
 }
 

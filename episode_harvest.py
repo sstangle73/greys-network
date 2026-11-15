@@ -48,7 +48,7 @@ PAUSE = 1.0
 
 # Category naming on this wiki, confirmed against the live API:
 #   Category:GA S14 Episodes / PP S1 Episodes / S19 S7 Episodes
-SHOW_SEASONS = {"GA": 22, "PP": 6, "S19": 7}
+SHOW_SEASONS = {"GA": 23, "PP": 6, "S19": 7}
 
 
 def api(params):

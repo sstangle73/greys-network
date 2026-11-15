@@ -1,7 +1,7 @@
 # Grey's Anatomy Universe relationship network
 
 A dataset and interactive chart of every romantic and parental tie across the
-whole universe — Grey's Anatomy (22 seasons), Station 19 (7) and Private
+whole universe — Grey's Anatomy (23 seasons, still airing), Station 19 (7) and Private
 Practice (6) — modelled so it can be replayed at any point in any of them.
 
 **Every date belongs to exactly one show's numbering.** A `3x05` on Carina's
@@ -11,13 +11,13 @@ first audit; `Show` on every edge is the fix.
 
 ## ⚠️ Spoiler rule — read this first
 
-**The owner is watching at Season 22, Episode 2.** Anything after that point is
-a spoiler for them.
+**The owner is watching at Season 22, Episode 2** (reconfirmed 2026-11-15).
+Anything after that point is a spoiler for them.
 
 - Never volunteer plot details past S22 E02 in conversation.
 - Data files may contain later events — that's intended; the chart hides them.
-- When discussing a correction past their cutoff, say *"a S22 change I won't
-  detail"* rather than describing it.
+- When discussing a correction past their cutoff, say *"a change past your
+  cutoff I won't detail"* rather than describing it.
 - When a date is uncertain, **date it LATE**. A too-late tag hides something
   they've already seen (mildly annoying). A too-early tag spoils them (not
   recoverable).
@@ -200,7 +200,8 @@ the wiki by name needs the alias table in `wiki_harvest.py`.
    good for catching missing minor partners. Her scope rules: a tie counts if
    the pair had sex or dated beyond one date, and both people appear in a
    present-day storyline.
-3. Episode recaps for Season 22, where the wiki is thinner.
+3. Episode recaps for the season still airing, where the wiki is thinner — an
+   episode page often has no `==Full Summary==` for a week or two after airing.
 
 **Do not ingest episode transcripts.** Facts extracted from them are fine, but
 full scripts must not land in the repo — and in practice they're a poor source
@@ -228,11 +229,9 @@ Where the remaining risk actually sits, for whoever picks this up:
   relationship is narrated in the past tense the only time it is ever mentioned.
   There is no cutoff at which a viewer would think these couples are together,
   so they only ever draw under "show past ties". Don't "fix" them.
-- **Evidence coverage: 135 cited, 15 inferred, 4 convention, 3 uncited, and 5
-  with no `citations.csv` row at all.** Those last 5 are all Season 22 ties the
-  wiki has not documented yet — they are audited but the reasoning was never
-  written down, and they show as "Unrecorded" rather than pretending. That is
-  the honest state; fill them in when the wiki catches up.
+- **Evidence coverage: 141 cited, 15 inferred, 4 convention, 3 uncited**, and
+  every romantic tie has a `citations.csv` row. A new tie with no row shows as
+  "Unrecorded" rather than pretending; write the row in the same change.
 - **The three ties still lacking an end episode** are Izzie & Hank (he is on
   screen only in 1x05, and nothing ends it there), Thatcher & Danielle (she
   appears once, and nothing ever ends it) and Naomi & William White (his death
@@ -248,6 +247,11 @@ Where the remaining risk actually sits, for whoever picks this up:
 - The wiki has **numbering errors** in Station 19 seasons 5-6: two different
   titles both cited `6x10`, one episode cited as both `5x10` and `5x20`, and a
   `610` missing its `x`. Treat S19 S5-S6 episode numbers with suspicion.
+
+**A new season is two numbers**: `SHOW_SEASONS` in `episode_harvest.py` (or
+its pages are never fetched or watched) and `SHOWS["GA"]["seasons"]` in
+`greys_network.py` (the slider's range). The play tests read the slider's own
+maximum, so they need no edit.
 
 To re-run the harvest:
 
@@ -285,9 +289,6 @@ address out of the public repo. When `action=raw` answers 403 or 429,
 
 Named on Dana's chart, no wiki confirmation found: Cathy Nelson, Dana Seabury,
 Nurse Colleen, Noelle.
-
-Estimated rather than sourced (both past the owner's cutoff): the end dates for
-Kwan & Mohanty and Amelia & Toni.
 
 Excluded on purpose: Koracick's late wife Dana Hamilton — never appears in a
 present-day storyline, which is the same rule Dana used to exclude her.

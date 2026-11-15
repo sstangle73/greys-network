@@ -70,9 +70,9 @@ Teddy Altman,Cass Beckman,Dating,21,6,,,,,yes,21x06 Night Moves,cited
 Thatcher Grey,Susan Grey,Married,2,22,3.0,23.0,2.0,,yes,2x22;3x23,cited
 Alex Karev,Lucy Fields,Dating,7,17,7.0,22.0,,,yes,,unrecorded
 Amelia Shepherd,Owen Hunt,Married,11,17,15.0,16.0,12.0,Divorced,yes,12x01;15x01,cited
-Amelia Shepherd,Toni Wright,Dating,22,11,22.0,18.0,,,yes,,unrecorded
+Amelia Shepherd,Toni Wright,Dating,22,11,,,,,yes,,unrecorded
 April Kepner,Tom Koracick,Fling,14,15,14.0,15.0,,,yes,14x15,cited
-Benson Kwan,Kavita Mohanty,Dating,22,7,22.0,16.0,,,yes,,unrecorded
+Benson Kwan,Kavita Mohanty,Dating,22,7,22.0,13.0,,,yes,,unrecorded
 Callie Torres,George O'Malley,Married,2,23,4.0,13.0,3.0,Divorced,yes,,unrecorded
 George O'Malley,Olivia Harper,Dating,1,8,2.0,2.0,,,yes,,unrecorded
 Jackson Avery,Mara Keaton,Fling,8,17,8.0,17.0,,,yes,8x17,cited
@@ -81,7 +81,7 @@ Jackson Avery,Jo Wilson,Fling,17,4,17.0,15.0,,,yes,17x01;17x04,cited
 Jo Wilson,Levi Schmitt,Fling,14,1,14.0,1.0,,,yes,,unrecorded
 Jo Wilson,Todd Eames,Dating,18,13,18.0,19.0,,,yes,,unrecorded
 Jo Wilson,Atticus Lincoln,Married,18,9,,,21.0,,yes,21x17,cited
-Jules Millin,Winston Ndugu,Dating,22,15,,,,,yes,,unrecorded
+Jules Millin,Winston Ndugu,Dating,22,15,23.0,2.0,,,yes,,unrecorded
 Mark Sloan,Callie Torres,Fling,3,4,7.0,10.0,,,yes,,unrecorded
 Mark Sloan,Reed Adamson,Fling,6,22,6.0,22.0,,,yes,,unrecorded
 Meredith Grey,Derek Shepherd,Married,1,1,11.0,21.0,7.0,,yes,1x01;7x20,cited
@@ -93,7 +93,7 @@ Owen Hunt,Teddy Altman,Married,14,17,,,17.0,Divorced,yes,15x01;17x17,cited
 Owen Hunt,Carina DeLuca,Fling,14,6,14.0,12.0,,,yes,14x06;14x07;14x12,cited
 Simone Griffith,Trey Delgado,Dating,19,9,19.0,20.0,,,yes,,unrecorded
 Simone Griffith,Lucas Adams,Dating,19,9,22.0,1.0,,,yes,19x09;21x17,cited
-Simone Griffith,Wes Bryant,Fling,21,17,,,,,yes,,unrecorded
+Simone Griffith,Wes Bryant,Dating,21,17,,,,,yes,,unrecorded
 Winston Ndugu,Iris,Dating,22,8,22.0,15.0,,,yes,,unrecorded
 Alex Karev,Callie Torres,Fling,6,13,6.0,13.0,,,yes,6x13,cited
 Alex Karev,Laurel Pinson,Fling,7,12,7.0,12.0,,,yes,7x12,cited
@@ -104,7 +104,7 @@ Levi Schmitt,James Morgan,Dating,21,4,,,,,yes,21x06,inferred
 April Kepner,Vikram Roy,Fling,14,10,14.0,10.0,,,yes,14x10;14x12;14x13,cited
 Jules Millin,Mika Yasuda,Dating,21,1,21.0,8.0,,,yes,21x01;21x08;21x10,cited
 Mark Sloan,Amelia Shepherd,Fling,7,3,7.0,3.0,,,yes,7x03 Superfreak,cited
-Lucas Adams,Dani Spencer,Fling,22,16,22.0,16.0,,,yes,,unrecorded
+Lucas Adams,Dani Spencer,Fling,22,15,22.0,16.0,,,yes,,unrecorded
 Atticus Lincoln,Jules Millin,Fling,19,1,19.0,1.0,,,yes,19x01 Everything Has Changed,cited
 Nico Kim,Jason Shaheen,Dating,20,3,,,,,yes,20x03,cited
 Jo Wilson,Chris Cleaver,Dating,14,15,14.0,15.0,,,yes,14x15,cited
@@ -161,3 +161,4 @@ Adele Webber,Allan (Roseridge),Dating,8,20,9.0,10.0,,,yes,,
 Stephanie Edwards,Kyle Diaz,Dating,12,20,12.0,23.0,,,yes,,
 Alex Karev,Leah Murphy,Fling,9,1,9.0,6.0,,,yes,,
 Owen Hunt,Nora Young,Dating,21,13,22.0,6.0,,,yes,21x13;22x04;22x06,cited
+Amelia Shepherd,Cass Beckman,Fling,22,18,23.0,1.0,,,yes,,
