@@ -47,15 +47,17 @@ test:
   image: public.ecr.aws/docker/library/node:24-slim
   needs: [build]
   # Keyed on the lockfile: a dependency change busts it, a data change does not.
+  # Caches npm's download cache (.npm/), not node_modules/: `npm ci` deletes node_modules first, so caching
+  # that saved nothing. `--prefer-offline` then installs from the restored cache.
   cache:
     key:
       files:
         - package-lock.json
     paths:
-      - node_modules/
+      - .npm/
     policy: pull-push
   script:
-    - npm ci --silent --no-audit --no-fund
+    - npm ci --cache .npm --prefer-offline --silent --no-audit --no-fund
     - node tests/paintcheck.mjs
     - node tests/runtime.mjs
     - node tests/crossshow.mjs
