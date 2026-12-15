@@ -11,6 +11,13 @@
 # names, tags and digests as Docker Hub's), outside Docker Hub's anonymous
 # pull limit.
 
+# The shared secret scan of each MR's new commits and of pushes to main
+# (sstangle73/ci-templates, gitleaks.yml; Steven, 2026-12-14: "All active GitLab repos").
+include:
+  - project: sstangle73/ci-templates
+    ref: main
+    file: gitleaks.yml
+
 stages: [build, test, deploy]
 
 variables:
